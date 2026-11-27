@@ -94,7 +94,7 @@
 
 
   {% if display_submitted %}
-    <footer class="node__meta">
+    <footer class="node__meta align-right">
       <div{{ author_attributes.addClass('w3-small node__submitted') }}>
         {% set CreatedDate = node.getCreatedTime|format_date('custom', 'Y-m-d') %}
         {% set ChangedDate = node.getChangedTime|format_date('custom', 'Y-m-d') %}

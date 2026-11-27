@@ -40,7 +40,7 @@
 .w3-sios-header {color:#000 !important; background-color:#ffffff !important}
 
 #header {
-    background-image: url('/system/files/common/Banner.png');
+    background-image: url('/sites/sios-svalbard.org/files/common/Banner.png');
     background-position: center;
     background-size: 100%;
 }
@@ -96,7 +96,7 @@ h2.w3-block-title {
   margin: 5px 0 !important;
 }
 
-/* Set the page with to 80 percent 
+/* Set the page with to 80 percent
 .w3-width-95-percent {
   max-width: 95%!important;
 }*/
@@ -149,10 +149,10 @@ h6 {
 }
 
 .home-header {
-   background-color: rgb(231, 176, 89); 
-   font-size: x-large; 
-   max-width: 490px; 
-   width: 100%; 
+   background-color: rgb(231, 176, 89);
+   font-size: x-large;
+   max-width: 490px;
+   width: 100%;
    padding: 10px 10px;
    text-align: center;
    margin: auto;
@@ -182,10 +182,10 @@ table {
 
 
 .boxes-header {
-   background-color: rgb(231, 176, 89); 
-   font-size: x-large; 
-   max-width: 490px; 
-   width: 100%; 
+   background-color: rgb(231, 176, 89);
+   font-size: x-large;
+   max-width: 490px;
+   width: 100%;
    padding: 10px 10px;
    text-align: center;
    margin: auto;
@@ -237,3 +237,36 @@ Metadata details pane link and heading colora
         color: #6495ED !important;
 }
 
+/**
+ * WEBFORM BOLD NOT BOLD CSS OVERRIDES
+ */
+form fieldset legend {
+    font-weight: bold !important;
+}
+div.js-form-item input[type="radio"] ~ label {
+    font-weight: normal !important;
+}
+div.js-form-item input[type="checkbox"] ~ label {
+    font-weight: normal !important;
+ }
+
+ /* Make sure contextual links have black text..hard to see with grey*/
+ .contextual-links {
+	 color: black !important;
+ }
+
+
+ /* paragraph bundles styles (main and subsection naviation cards) */
+
+ div.paragraph--type--navigation-card-main > div.paragraph__inner {
+  margin: 2px;
+  margin-bottom: 10px;
+ }
+
+div.sios--nav--image--main {
+      margin: 0.5em;
+}
+ div.sios-nav-card-image {
+  display: grid !important;
+  place-items: center;
+ }

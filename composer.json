@@ -1,0 +1,6 @@
+{
+    "name": "metno/sios",
+    "description": "d8w3css subtheme for SIOS website",
+    "type": "drupal-custom-theme",
+    "license": "GPL-2.0-or-later"
+}
