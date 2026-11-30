@@ -257,16 +257,37 @@ div.js-form-item input[type="checkbox"] ~ label {
 
 
  /* paragraph bundles styles (main and subsection naviation cards) */
-
- div.paragraph--type--navigation-card-main > div.paragraph__inner {
-  margin: 2px;
-  margin-bottom: 10px;
+div.paragraph--type--navigation-card-main > div.paragraph__inner {
+  margin: auto;
+  margin-bottom: 1em;
+  margin-top: 1em;
+  padding: 1em;
  }
 
-div.sios--nav--image--main {
-      margin: 0.5em;
-}
+ div.sios-nav-card-image-main {
+  display: grid !important;
+  place-items: center;
+  padding-top 0.5em;
+  padding-bottom 0.5em;
+ }
  div.sios-nav-card-image {
   display: grid !important;
   place-items: center;
+  margin-top 0.5em;
+  margin-bottom 0.5em;
  }
+
+
+/* Disable flex in some exposed forms */
+#views-exposed-form-sios-gios-ri-page-1 > div {
+	display: grid;
+}
+#views-exposed-form-aen-search-page-1 > div {
+	display: grid;
+}
+#views-exposed-form-logistic-notice-board-page-1 > div {
+	display: grid;
+}
+#views-exposed-form-sios-institution-catalogue-page-1 > div {
+	display: grid;
+}
